@@ -1,4 +1,259 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Antena1.pe@SD" tvg-logo="https://i.imgur.com/Bt0yGtw.jpeg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="General",Antena 1 (Peru) (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
-http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/antenauno.stream/playlist.m3u8
+#EXTINF:-1,1 ANTENA UNO
+http://192.168.14.2:80/g-premium/gigaredp26/1
+#EXTINF:-1,2 CANAL2
+http://192.168.14.2:80/g-premium/gigaredp26/2
+#EXTINF:-1,3 CANAL3
+http://192.168.14.2:80/g-premium/gigaredp26/3
+#EXTINF:-1,4 INKA VISION
+http://192.168.14.2:80/g-premium/gigaredp26/4
+#EXTINF:-1,5 UCAYALI TV
+http://192.168.14.2:80/g-premium/gigaredp26/5
+#EXTINF:-1,6 CANAL6
+http://192.168.14.2:80/g-premium/gigaredp26/6
+#EXTINF:-1,7 SELVA TV
+http://192.168.14.2:80/g-premium/gigaredp26/7
+#EXTINF:-1,8 R&TV ALTURA
+http://192.168.14.2:80/g-premium/gigaredp26/8
+#EXTINF:-1,9 AMERICA TV
+http://192.168.14.2:80/g-premium/gigaredp26/9
+#EXTINF:-1,10 LATINA TV
+http://192.168.14.2:80/g-premium/gigaredp26/10
+#EXTINF:-1,11 PANAMERICANA TV
+http://192.168.14.2:80/g-premium/gigaredp26/11
+#EXTINF:-1,12 ATV
+http://192.168.14.2:80/g-premium/gigaredp26/12
+#EXTINF:-1,13 TV PERU
+http://192.168.14.2:80/g-premium/gigaredp26/13
+#EXTINF:-1,14 RPP
+http://192.168.14.2:80/g-premium/gigaredp26/14
+#EXTINF:-1,15 EXITOSA
+http://192.168.14.2:80/g-premium/gigaredp26/15
+#EXTINF:-1,16 CANAL N
+http://192.168.14.2:80/g-premium/gigaredp26/16
+#EXTINF:-1,17 PLUS LIFE
+http://192.168.14.2:80/g-premium/gigaredp26/17
+#EXTINF:-1,18 GLOBAL TV
+http://192.168.14.2:80/g-premium/gigaredp26/18
+#EXTINF:-1,19 DISCOVERY CHANNEL
+http://192.168.14.2:80/g-premium/gigaredp26/19
+#EXTINF:-1,20 DISCOVERY SCIENCE
+http://192.168.14.2:80/g-premium/gigaredp26/20
+#EXTINF:-1,21 TURBO DISCOVERY
+http://192.168.14.2:80/g-premium/gigaredp26/21
+#EXTINF:-1,22 DISCOVERY WORLD
+http://192.168.14.2:80/g-premium/gigaredp26/22
+#EXTINF:-1,23 DISCOVERY THEATER
+http://192.168.14.2:80/g-premium/gigaredp26/23
+#EXTINF:-1,24 NATGEO
+http://192.168.14.2:80/g-premium/gigaredp26/24
+#EXTINF:-1,25 HISTORY
+http://192.168.14.2:80/g-premium/gigaredp26/25
+#EXTINF:-1,26 HISTORY 2
+http://192.168.14.2:80/g-premium/gigaredp26/26
+#EXTINF:-1,27 ANIMAL PLANET
+http://192.168.14.2:80/g-premium/gigaredp26/27
+#EXTINF:-1,28 WILLAX
+http://192.168.14.2:80/g-premium/gigaredp26/28
+#EXTINF:-1,29 KARIBEÑA
+http://192.168.14.2:80/g-premium/gigaredp26/29
+#EXTINF:-1,30 CNN ESPAÑOL
+http://192.168.14.2:80/g-premium/gigaredp26/30
+#EXTINF:-1,31 CNN CHILE
+http://192.168.14.2:80/g-premium/gigaredp26/31
+#EXTINF:-1,32 CNN
+http://192.168.14.2:80/g-premium/gigaredp26/32
+#EXTINF:-1,33 BBC NEWS
+http://192.168.14.2:80/g-premium/gigaredp26/33
+#EXTINF:-1,34 DW
+http://192.168.14.2:80/g-premium/gigaredp26/34
+#EXTINF:-1,35 FRANCE24
+http://192.168.14.2:80/g-premium/gigaredp26/35
+#EXTINF:-1,36 T13 CHILE
+http://192.168.14.2:80/g-premium/gigaredp26/36
+#EXTINF:-1,37 CNN CHILE 2
+http://192.168.14.2:80/g-premium/gigaredp26/37
+#EXTINF:-1,38 NTN24
+http://192.168.14.2:80/g-premium/gigaredp26/38
+#EXTINF:-1,39 CARTOON NETWORK
+http://192.168.14.2:80/g-premium/gigaredp26/39
+#EXTINF:-1,40 DISNEY CHANNEL
+http://192.168.14.2:80/g-premium/gigaredp26/40
+#EXTINF:-1,41 NICKELODEON
+http://192.168.14.2:80/g-premium/gigaredp26/41
+#EXTINF:-1,42 DISCOVERY KIDS
+http://192.168.14.2:80/g-premium/gigaredp26/42
+#EXTINF:-1,43 DISNEY JR.
+http://192.168.14.2:80/g-premium/gigaredp26/43
+#EXTINF:-1,44 NICK JR.
+http://192.168.14.2:80/g-premium/gigaredp26/44
+#EXTINF:-1,45 CARTOONITO
+http://192.168.14.2:80/g-premium/gigaredp26/45
+#EXTINF:-1,46 CGTN ESPAÑOL
+http://192.168.14.2:80/g-premium/gigaredp26/46
+#EXTINF:-1,47 TOONCAST
+http://192.168.14.2:80/g-premium/gigaredp26/47
+#EXTINF:-1,48 BABYTV
+http://192.168.14.2:80/g-premium/gigaredp26/48
+#EXTINF:-1,49 MOVISTAR TV
+http://192.168.14.2:80/g-premium/gigaredp26/49
+#EXTINF:-1,50 ESPN
+http://192.168.14.2:80/g-premium/gigaredp26/50
+#EXTINF:-1,51 ESPN2
+http://192.168.14.2:80/g-premium/gigaredp26/51
+#EXTINF:-1,52 ESPN3
+http://192.168.14.2:80/g-premium/gigaredp26/52
+#EXTINF:-1,53 ESPN4
+http://192.168.14.2:80/g-premium/gigaredp26/53
+#EXTINF:-1,54 ESPN5
+http://192.168.14.2:80/g-premium/gigaredp26/54
+#EXTINF:-1,55 ESPN6
+http://192.168.14.2:80/g-premium/gigaredp26/55
+#EXTINF:-1,56 CANAL56
+http://192.168.14.2:80/g-premium/gigaredp26/56
+#EXTINF:-1,57 ESPN PREMIUM
+http://192.168.14.2:80/g-premium/gigaredp26/57
+#EXTINF:-1,58 TNT SPORTS PREMIUM
+http://192.168.14.2:80/g-premium/gigaredp26/58
+#EXTINF:-1,59 CANAL L1
+http://192.168.14.2:80/g-premium/gigaredp26/59
+#EXTINF:-1,60 L1 MAX
+http://192.168.14.2:80/g-premium/gigaredp26/60
+#EXTINF:-1,61 VIA X SPORTS
+http://192.168.14.2:80/g-premium/gigaredp26/61
+#EXTINF:-1,62 HBO
+http://192.168.14.2:80/g-premium/gigaredp26/62
+#EXTINF:-1,63 HBO2
+http://192.168.14.2:80/g-premium/gigaredp26/63
+#EXTINF:-1,64 HBO+
+http://192.168.14.2:80/g-premium/gigaredp26/64
+#EXTINF:-1,65 HBO FAMILY
+http://192.168.14.2:80/g-premium/gigaredp26/65
+#EXTINF:-1,66 HBO POP
+http://192.168.14.2:80/g-premium/gigaredp26/66
+#EXTINF:-1,67 HBO XTREME
+http://192.168.14.2:80/g-premium/gigaredp26/67
+#EXTINF:-1,68 CINEMAX
+http://192.168.14.2:80/g-premium/gigaredp26/68
+#EXTINF:-1,69 CANAL C
+http://192.168.14.2:80/g-premium/gigaredp26/69
+#EXTINF:-1,70 CANAL70
+http://192.168.14.2:80/g-premium/gigaredp26/70
+#EXTINF:-1,71 GOLDEN
+http://192.168.14.2:80/g-premium/gigaredp26/71
+#EXTINF:-1,72 GOLDEN PREMIER
+http://192.168.14.2:80/g-premium/gigaredp26/72
+#EXTINF:-1,73 GOLDEN EDGE
+http://192.168.14.2:80/g-premium/gigaredp26/73
+#EXTINF:-1,74 TNT
+http://192.168.14.2:80/g-premium/gigaredp26/74
+#EXTINF:-1,75 AXN
+http://192.168.14.2:80/g-premium/gigaredp26/75
+#EXTINF:-1,76 WARNER TV
+http://192.168.14.2:80/g-premium/gigaredp26/76
+#EXTINF:-1,77 SONY CHANNEL
+http://192.168.14.2:80/g-premium/gigaredp26/77
+#EXTINF:-1,78 FX
+http://192.168.14.2:80/g-premium/gigaredp26/78
+#EXTINF:-1,79 AMC NETWORKS
+http://192.168.14.2:80/g-premium/gigaredp26/79
+#EXTINF:-1,80 TNT SERIES
+http://192.168.14.2:80/g-premium/gigaredp26/80
+#EXTINF:-1,81 UNIVERSAL TV HD
+http://192.168.14.2:80/g-premium/gigaredp26/81
+#EXTINF:-1,82 STUDIO UNIVERSAL
+http://192.168.14.2:80/g-premium/gigaredp26/82
+#EXTINF:-1,83 FILM&ARTS
+http://192.168.14.2:80/g-premium/gigaredp26/83
+#EXTINF:-1,84 STAR CHANNEL
+http://192.168.14.2:80/g-premium/gigaredp26/84
+#EXTINF:-1,85 SPACE
+http://192.168.14.2:80/g-premium/gigaredp26/85
+#EXTINF:-1,86 COMEDY CENTRAL
+http://192.168.14.2:80/g-premium/gigaredp26/86
+#EXTINF:-1,87 TELEFE
+http://192.168.14.2:80/g-premium/gigaredp26/87
+#EXTINF:-1,88 RAI ITALIA
+http://192.168.14.2:80/g-premium/gigaredp26/88
+#EXTINF:-1,89 ADULT SWIM
+http://192.168.14.2:80/g-premium/gigaredp26/89
+#EXTINF:-1,90 CANAL90
+http://192.168.14.2:80/g-premium/gigaredp26/90
+#EXTINF:-1,91 TLN TLNOVELAS
+http://192.168.14.2:80/g-premium/gigaredp26/91
+#EXTINF:-1,92 PASIONES
+http://192.168.14.2:80/g-premium/gigaredp26/92
+#EXTINF:-1,93 SUN
+http://192.168.14.2:80/g-premium/gigaredp26/93
+#EXTINF:-1,94 CANAL94
+http://192.168.14.2:80/g-premium/gigaredp26/94
+#EXTINF:-1,95 TELEMUNDO INTERNACIONAL
+http://192.168.14.2:80/g-premium/gigaredp26/95
+#EXTINF:-1,99 TEVE
+http://192.168.14.2:80/g-premium/gigaredp26/99
+#EXTINF:-1,100 O TV
+http://192.168.14.2:80/g-premium/gigaredp26/100
+#EXTINF:-1,101 POPU TV
+http://192.168.14.2:80/g-premium/gigaredp26/101
+#EXTINF:-1,102 HEI NOW
+http://192.168.14.2:80/g-premium/gigaredp26/102
+#EXTINF:-1,103 MTV
+http://192.168.14.2:80/g-premium/gigaredp26/103
+#EXTINF:-1,104 CANAL104
+http://192.168.14.2:80/g-premium/gigaredp26/104
+#EXTINF:-1,105 CANAL105
+http://192.168.14.2:80/g-premium/gigaredp26/105
+#EXTINF:-1,106 STINGRAY iCONCERTS
+http://192.168.14.2:80/g-premium/gigaredp26/106
+#EXTINF:-1,107 H TV
+http://192.168.14.2:80/g-premium/gigaredp26/107
+#EXTINF:-1,108 CANAL108
+http://192.168.14.2:80/g-premium/gigaredp26/108
+#EXTINF:-1,109 EWTN
+http://192.168.14.2:80/g-premium/gigaredp26/109
+#EXTINF:-1,110 GOURMET
+http://192.168.14.2:80/g-premium/gigaredp26/110
+#EXTINF:-1,111 H&H DISCOVERY
+http://192.168.14.2:80/g-premium/gigaredp26/111
+#EXTINF:-1,112 HGTV
+http://192.168.14.2:80/g-premium/gigaredp26/112
+#EXTINF:-1,113 TLC
+http://192.168.14.2:80/g-premium/gigaredp26/113
+#EXTINF:-1,114 USA
+http://192.168.14.2:80/g-premium/gigaredp26/114
+#EXTINF:-1,115 A&E
+http://192.168.14.2:80/g-premium/gigaredp26/115
+#EXTINF:-1,116 DHE
+http://192.168.14.2:80/g-premium/gigaredp26/116
+#EXTINF:-1,117 MEGA
+http://192.168.14.2:80/g-premium/gigaredp26/117
+#EXTINF:-1,118 TLC
+http://192.168.14.2:80/g-premium/gigaredp26/118
+#EXTINF:-1,119 CANAL119
+http://192.168.14.2:80/g-premium/gigaredp26/119
+#EXTINF:-1,120 BETHEL
+http://192.168.14.2:80/g-premium/gigaredp26/120
+#EXTINF:-1,121 ATV +
+http://192.168.14.2:80/g-premium/gigaredp26/121
+#EXTINF:-1,122 ATV SUR
+http://192.168.14.2:80/g-premium/gigaredp26/122
+#EXTINF:-1,123 NATIVA
+http://192.168.14.2:80/g-premium/gigaredp26/123
+#EXTINF:-1,124 CANAL124
+http://192.168.14.2:80/g-premium/gigaredp26/124
+#EXTINF:-1,125 KANAL D DRAMA
+http://192.168.14.2:80/g-premium/gigaredp26/125
+#EXTINF:-1,126 TNT NOVELAS
+http://192.168.14.2:80/g-premium/gigaredp26/126
+#EXTINF:-1,127 DREAMWORKS
+http://192.168.14.2:80/g-premium/gigaredp26/127
+#EXTINF:-1,128 LOVE NATURE
+http://192.168.14.2:80/g-premium/gigaredp26/128
+#EXTINF:-1,129 RT TV
+http://192.168.14.2:80/g-premium/gigaredp26/129
+#EXTINF:-1,130 KPOP
+http://192.168.14.2:80/g-premium/gigaredp26/130
+#EXTINF:-1,131 CANAL131
+http://192.168.14.2:80/g-premium/gigaredp26/131
+#EXTINF:-1,132 ESPERANZA
+http://192.168.14.2:80/g-premium/gigaredp26/132
